@@ -2,7 +2,7 @@
 
 
 
-Hello! |Hola! |Konicheva!
+Hello! |Hola¡ |Konicheva!
 
 
 it’s cool jailbreak 
